@@ -1,3 +1,9 @@
+1) in real time, when session is getting opened and when sess is getting closed, we are just using crudRepository.save(), internally is it opening and closing session?????
+
+2) what is difference between jparepo.save(), ses.save(), what happens if we call jparepo.save(), how it is related to ses.save(), see the intervals
+
+3) what happens on ses.close()- means will it closes the connection- then after jparepo.save() will internally ses also will get closed??
+
 all 4 generators and their differences
 finder methods- orderby,fetch only top 2 records, to fetch only few columns, / 
 -- fetch with projections - class and interfaced based projections (when to use which) - advantages and disadvantages of each
@@ -42,5 +48,8 @@ since we already have  transaction , both the finder methods will use a existing
 
 obje state , will crudRepo.save() fires insert query  immediately? what is flush?
 
-
-
+1) with finder methods - use projections- and fetch only few col, with paging and sort by /order by 2 condi, (then create sort obj and pass)
+ finder- top 2 rows, order by 
+spr jdbc interview questions
+1) use resultSetExtractor - and collect only those rec which matched the criteria
+ex:- if u fetch 3 col, if 1st col is true then take 2nd col, if 1st col is false then take 3rd col
