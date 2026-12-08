@@ -8,6 +8,8 @@ select * from company;
 select * from vendor;
 select * from company_vendors;
 
+SELECT * FROM mani.gcc;
+
 select * from product;
 
 select * from heroine;

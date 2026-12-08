@@ -4,8 +4,16 @@ spring.datasource.username=manideep
 spring.datasource.password=MANIDEEP
 spring.jpa.show-sql=true
 spring.jpa.hibernate.ddl-auto=update
+
+# If you're using a recent Spring Boot 3.x / Hibernate 6.x version, you generally don't need to specify the dialect manually.
+
+#  older dialect 
 spring.jpa.properties.hibernate.dialect = org.hibernate.dialect.MySQL8Dialect
+# newer dialect 
+spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.MySQLDialect
+
 spring.jpa.databse-platform = org.hibernate.dialect.MySQL8Dialect
 spring.jpa.properties.hibernate.format_sql=true
+
 
 
